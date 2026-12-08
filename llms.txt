@@ -1,6 +1,6 @@
 # 인스업 (제이에이치기획)
 
-> 소상공인 사장님을 위한 인스타그램 운영대행(전국·전 업종 온라인 진행). 릴스 제작·운영, 계정 활성화 최적화 관리, 인기게시물 키워드 노출 관리를 제공합니다. 노출·조회수 등 결과는 보장하지 않으며, 숫자만 채우는 관리는 하지 않습니다.
+> 소상공인 사장님을 위한 인스타그램 운영대행(전국·전 업종 온라인 진행). 릴스·게시물 제작과 홍보(키워드 노출 관리)를 함께 진행하며, 릴스 제작·운영, 계정 활성화 최적화 관리, 인기게시물 키워드 노출 관리를 제공합니다. 노출·조회수 등 결과는 보장하지 않으며, 숫자만 채우는 관리는 하지 않습니다.
 
 ## 서비스
 - [서비스 전체](https://insup.co.kr/services/): 제공 서비스와 진행 방식
@@ -95,3 +95,55 @@
 - 상호: 제이에이치기획 / 대표: 하진훈 / 사업자등록번호: 504-28-48757
 - 주소: 경기도 남양주시 진건오남로105번길 6, 상가 303
 - 이메일: shop0448@gmail.com / 카카오톡 오픈채팅: https://open.kakao.com/o/sfoCb2Bi
+
+## 인기 검색 주제 (질문·용어·비교·업종 팁)
+- [인스타 도달이 갑자기 줄었을 때 원인과 점검 순서](https://insup.co.kr/qna/%EC%9D%B8%EC%8A%A4%ED%83%80-%EB%8F%84%EB%8B%AC-%EA%B0%91%EC%9E%90%EA%B8%B0-%EC%A4%84%EC%97%88%EC%9D%84%EB%95%8C/)
+- [인스타 검색에 내 계정이 안 뜰 때 확인할 것](https://insup.co.kr/qna/%EC%9D%B8%EC%8A%A4%ED%83%80-%EA%B2%80%EC%83%89%EC%97%90-%EB%82%B4-%EA%B3%84%EC%A0%95-%EC%95%88%EB%9C%B0%EB%95%8C/)
+- [인스타 계정 이름에 키워드 넣는 법](https://insup.co.kr/qna/%EC%9D%B8%EC%8A%A4%ED%83%80-%EA%B3%84%EC%A0%95%EC%9D%B4%EB%A6%84-%ED%82%A4%EC%9B%8C%EB%93%9C-%EB%84%A3%EB%8A%94%EB%B2%95/)
+- [인스타 프로필 소개글 쓰는 법과 예시 구조](https://insup.co.kr/qna/%EC%9D%B8%EC%8A%A4%ED%83%80-%ED%94%84%EB%A1%9C%ED%95%84-%EC%86%8C%EA%B0%9C%EA%B8%80-%EC%93%B0%EB%8A%94%EB%B2%95/)
+- [인스타 검색 탭 종류와 가게가 노출되는 자리](https://insup.co.kr/qna/%EC%9D%B8%EC%8A%A4%ED%83%80-%EA%B2%80%EC%83%89-%ED%83%AD-%EC%A2%85%EB%A5%98%EC%99%80-%EC%93%B0%EC%9E%84/)
+- [릴스 해시태그 몇 개 붙이는 게 좋을까](https://insup.co.kr/qna/%EB%A6%B4%EC%8A%A4-%ED%95%B4%EC%8B%9C%ED%83%9C%EA%B7%B8-%EB%AA%87%EA%B0%9C-%EB%B6%99%EC%9D%B4%EB%82%98/)
+- [릴스 길이는 몇 초가 좋을까 - 길이 정하는 기준](https://insup.co.kr/qna/%EB%A6%B4%EC%8A%A4-%EA%B8%B8%EC%9D%B4-%EB%AA%87%EC%B4%88%EA%B0%80-%EC%A2%8B%EB%82%98/)
+- [릴스 검색 최적화 방법 - 영상 속 키워드 넣는 위치](https://insup.co.kr/qna/%EB%A6%B4%EC%8A%A4-%EA%B2%80%EC%83%89-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%B0%A9%EB%B2%95/)
+- [릴스 제작 비용은 어떻게 정해지나요 - 견적 기준](https://insup.co.kr/qna/%EB%A6%B4%EC%8A%A4-%EC%A0%9C%EC%9E%91-%EB%B9%84%EC%9A%A9-%EC%A0%95%ED%95%B4%EC%A7%80%EB%8A%94-%EA%B8%B0%EC%A4%80/)
+- [인스타 대행 후기 볼 때 확인할 것](https://insup.co.kr/qna/%EC%9D%B8%EC%8A%A4%ED%83%80-%EB%8C%80%ED%96%89-%ED%9B%84%EA%B8%B0-%EB%B3%BC%EB%95%8C-%ED%99%95%EC%9D%B8%ED%95%A0-%EA%B2%83/)
+- [인스타 신규 계정 첫 2주 운영 순서](https://insup.co.kr/qna/%EC%9D%B8%EC%8A%A4%ED%83%80-%EC%8B%A0%EA%B7%9C%EA%B3%84%EC%A0%95-%EC%B2%AB-2%EC%A3%BC-%EC%9A%B4%EC%98%81/)
+- [인스타 비즈니스 계정 전환 방법과 얻는 기능](https://insup.co.kr/qna/%EC%9D%B8%EC%8A%A4%ED%83%80-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4%EA%B3%84%EC%A0%95-%EC%A0%84%ED%99%98-%EB%B0%A9%EB%B2%95/)
+- [오래 방치한 인스타 계정 다시 살리는 법](https://insup.co.kr/qna/%EC%9D%B8%EC%8A%A4%ED%83%80-%ED%9C%B4%EB%A9%B4%EA%B3%84%EC%A0%95-%EB%8B%A4%EC%8B%9C-%EC%82%B4%EB%A6%AC%EA%B8%B0/)
+- [광고비 없이 인스타 노출 늘리는 법](https://insup.co.kr/qna/%EA%B4%91%EA%B3%A0-%EC%97%86%EC%9D%B4-%EC%9D%B8%EC%8A%A4%ED%83%80-%EB%85%B8%EC%B6%9C-%EB%8A%98%EB%A6%AC%EB%8A%94-%EB%B2%95/)
+- [인스타 탐색탭에 노출되려면 - 확인할 것](https://insup.co.kr/qna/%EC%9D%B8%EC%8A%A4%ED%83%80-%ED%83%90%EC%83%89%ED%83%AD-%EB%85%B8%EC%B6%9C-%EB%90%98%EB%A0%A4%EB%A9%B4/)
+- [네이버 플레이스와 인스타 같이 운영하는 법](https://insup.co.kr/qna/%EB%84%A4%EC%9D%B4%EB%B2%84-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%9D%B8%EC%8A%A4%ED%83%80-%EA%B0%99%EC%9D%B4-%EC%9A%B4%EC%98%81/)
+- [다른 앱 워터마크가 붙은 영상 릴스에 올려도 되나](https://insup.co.kr/qna/%EB%A6%B4%EC%8A%A4-%EC%9B%8C%ED%84%B0%EB%A7%88%ED%81%AC-%EC%98%81%EC%83%81-%EC%98%AC%EB%A0%A4%EB%8F%84-%EB%90%98%EB%82%98/)
+- [인스타 오래된 게시물 삭제해도 되나 - 정리 기준](https://insup.co.kr/qna/%EC%9D%B8%EC%8A%A4%ED%83%80-%EC%98%A4%EB%9E%98%EB%90%9C-%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%82%AD%EC%A0%9C-%EC%A0%95%EB%A6%AC/)
+- [탐색 탭 뜻 - 인스타그램 용어 설명](https://insup.co.kr/term/%ED%83%90%EC%83%89%ED%83%AD/)
+- [해시태그 뜻 - 인스타그램 용어 설명](https://insup.co.kr/term/%ED%95%B4%EC%8B%9C%ED%83%9C%EA%B7%B8/)
+- [후킹 뜻 - 릴스 첫 3초와 마케팅 용어](https://insup.co.kr/term/%ED%9B%84%ED%82%B9/)
+- [릴스 SEO 뜻 - 릴스 검색 최적화 용어 설명](https://insup.co.kr/term/%EB%A6%B4%EC%8A%A4-seo/)
+- [위치 태그 뜻 - 인스타그램 용어 설명](https://insup.co.kr/term/%EC%9C%84%EC%B9%98%ED%83%9C%EA%B7%B8/)
+- [저품질 뜻 - 인스타그램에서 말하는 저품질 계정](https://insup.co.kr/term/%EC%A0%80%ED%92%88%EC%A7%88/)
+- [대체 텍스트 뜻 - 인스타그램 용어 설명](https://insup.co.kr/term/%EB%8C%80%EC%B2%B4%ED%85%8D%EC%8A%A4%ED%8A%B8/)
+- [인스타그램 vs 틱톡, 가게는 어디에 집중할까](https://insup.co.kr/compare/%EC%9D%B8%EC%8A%A4%ED%83%80-vs-%ED%8B%B1%ED%86%A1/)
+- [릴스 vs 유튜브 쇼츠, 차이와 선택](https://insup.co.kr/compare/%EB%A6%B4%EC%8A%A4-vs-%EC%9C%A0%ED%8A%9C%EB%B8%8C-%EC%87%BC%EC%B8%A0/)
+- [인스타그램 vs 카카오톡 채널, 가게 홍보 비교](https://insup.co.kr/compare/%EC%9D%B8%EC%8A%A4%ED%83%80-vs-%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1-%EC%B1%84%EB%84%90/)
+- [네일샵 릴스 소재 15가지](https://insup.co.kr/tips/%EB%84%A4%EC%9D%BC%EC%83%B5-%EB%A6%B4%EC%8A%A4-%EC%86%8C%EC%9E%AC-15%EA%B0%80%EC%A7%80/)
+- [헬스장 릴스 소재 15가지](https://insup.co.kr/tips/%ED%97%AC%EC%8A%A4%EC%9E%A5-%EB%A6%B4%EC%8A%A4-%EC%86%8C%EC%9E%AC-15%EA%B0%80%EC%A7%80/)
+- [병원·한의원 인스타 운영 주의사항](https://insup.co.kr/tips/%EB%B3%91%EC%9B%90-%EC%9D%B8%EC%8A%A4%ED%83%80-%EC%9A%B4%EC%98%81-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD/)
+- [펜션 인스타 콘텐츠 가이드](https://insup.co.kr/tips/%ED%8E%9C%EC%85%98-%EC%9D%B8%EC%8A%A4%ED%83%80-%EC%BD%98%ED%85%90%EC%B8%A0-%EA%B0%80%EC%9D%B4%EB%93%9C/)
+- [꽃집 인스타 콘텐츠 아이디어](https://insup.co.kr/tips/%EA%BD%83%EC%A7%91-%EC%9D%B8%EC%8A%A4%ED%83%80-%EC%BD%98%ED%85%90%EC%B8%A0-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4/)
+
+## 핵심 키워드 주제 (최적화·활성화·릴스·반응)
+- [인스타 최적화 - 계정·게시물·릴스 최적화 한 번에 정리](https://insup.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80-%EC%B5%9C%EC%A0%81%ED%99%94/)
+- [인스타 활성화 - 계정이 살아나는 반응 만들기](https://insup.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80-%ED%99%9C%EC%84%B1%ED%99%94/)
+- [인스타 탐색탭 최상위 노출 - 가능한 접근법과 한계](https://insup.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80-%ED%83%90%EC%83%89%ED%83%AD-%EC%B5%9C%EC%83%81%EC%9C%84/)
+- [인스타 게시물 최상위 노출 - 검색 결과 위쪽에 보이려면](https://insup.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80-%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%B5%9C%EC%83%81%EC%9C%84/)
+- [인스타 인기게시물 되는 법 - 키워드 검색 상단에 보이려면](https://insup.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80-%EC%9D%B8%EA%B8%B0%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EB%90%98%EB%8A%94%EB%B2%95/)
+- [인스타 좋아요 받는 법 - 자연스럽게 늘리는 콘텐츠](https://insup.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%B0%9B%EB%8A%94%EB%B2%95/)
+- [인스타 공유 많이 받는 법 - 보내고 싶은 콘텐츠 만들기](https://insup.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80-%EA%B3%B5%EC%9C%A0-%EB%A7%8E%EC%9D%B4-%EB%B0%9B%EB%8A%94%EB%B2%95/)
+- [인스타 저장하기 늘리는 법 - 저장되는 콘텐츠의 조건](https://insup.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80-%EC%A0%80%EC%9E%A5-%EB%8A%98%EB%A6%AC%EB%8A%94%EB%B2%95/)
+- [인스타 리포스트 - 기능 설명과 가게 활용법](https://insup.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80-%EB%A6%AC%ED%8F%AC%EC%8A%A4%ED%8A%B8/)
+- [릴스 상위노출 - 릴스 검색에서 위쪽에 보이려면](https://insup.co.kr/%EB%A6%B4%EC%8A%A4-%EC%83%81%EC%9C%84%EB%85%B8%EC%B6%9C/)
+- [릴스 최적화 노출 - 릴스가 더 많이 보이게 정리하는 법](https://insup.co.kr/%EB%A6%B4%EC%8A%A4-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%85%B8%EC%B6%9C/)
+- [릴스 터지는 법 - 조회수가 늘어나는 영상의 공통점](https://insup.co.kr/%EB%A6%B4%EC%8A%A4-%ED%84%B0%EC%A7%80%EB%8A%94%EB%B2%95/)
+- [릴스 관련 총정리 - 제작·최적화·노출·조회수](https://insup.co.kr/%EB%A6%B4%EC%8A%A4-%EC%9A%B4%EC%98%81-%EC%B4%9D%EC%A0%95%EB%A6%AC/)
+- [인스타 피드 운영 관리 - 게시물 구성과 그리드 정리](https://insup.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80-%ED%94%BC%EB%93%9C-%EC%9A%B4%EC%98%81-%EA%B4%80%EB%A6%AC/)
+- [인스타 팔로워·공유·좋아요·저장 총정리 - 반응 지표 4가지](https://insup.co.kr/%EC%9D%B8%EC%8A%A4%ED%83%80-%ED%8C%94%EB%A1%9C%EC%9B%8C-%EA%B3%B5%EC%9C%A0-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%A0%80%EC%9E%A5/)
